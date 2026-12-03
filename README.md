@@ -51,6 +51,9 @@ It supports glob patterns with negation patterns (e.g. `!NPM`) and multiple patt
       NPM
 ```
 
+If a package has multiple alerts, `packages-lines` and `packages-json` contain the highest first patched version among them,
+so that updating the package to the version resolves all alerts of the package.
+
 ## Specification
 
 ### Inputs

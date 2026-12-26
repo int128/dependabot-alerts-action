@@ -40,7 +40,9 @@ export type SecurityAdvisorySeverity =
   /** Low. */
   | 'LOW'
   /** Moderate. */
-  | 'MODERATE';
+  | 'MODERATE'
+  /** Unknown. */
+  | 'UNKNOWN';
 
 export type GetVulnerabilityAlertsQueryVariables = Exact<{
   owner: string;
